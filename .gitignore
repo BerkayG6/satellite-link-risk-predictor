@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Data
+data/raw/
+data/cache/
+data/processed/
+
+# Models
+models/*.joblib
+
+# Flutter
+sat_risk_dashboard/build/
+sat_risk_dashboard/.dart_tool/
+sat_risk_dashboard/.idea/
+sat_risk_dashboard/.metadata
+
+# OS
+.DS_Store
+Thumbs.db
